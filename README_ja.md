@@ -12,9 +12,7 @@
 | [ocr](./plugins/ocr) | OCRで画像からテキストを抽出しクリップボードにコピー | 1.0.0 |
 | [gen-ai-image-prompt-creator](./plugins/gen-ai-image-prompt-creator) | イラスト、キャラクター、漫画、サムネイル、図解、SNS向け画像プロンプト生成 | 1.0.0 |
 | [ai-news-fetcher](./plugins/ai-news-fetcher) | AIニュースを取得し日英バイリンガル記事を生成 | 1.0.0 |
-| [technyan-x-post-generator](./plugins/technyan-x-post-generator) | テックにゃんキャラクターのXポスト下書き生成 | 1.0.0 |
 | [note-optimizer](./plugins/note-optimizer) | noteプラットフォーム向けに記事を最適化 | 1.0.0 |
-| [x-post-optimizer](./plugins/x-post-optimizer) | アルゴリズムとエンゲージメント向けにXポストを最適化 | 1.0.0 |
 | [youtube-metadata-creator](./plugins/youtube-metadata-creator) | テック動画向けYouTubeメタデータ生成 | 1.0.0 |
 | [tech-blog-writer](./plugins/tech-blog-writer) | SEO対策済みテックブログ記事の作成・最適化 | 1.0.0 |
 | [chrome-ext-toolkit](./plugins/chrome-ext-toolkit) | Chrome拡張機能の開発とレビュー対応 | 1.0.0 |

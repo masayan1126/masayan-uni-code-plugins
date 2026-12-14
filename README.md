@@ -12,9 +12,7 @@ Claude Code plugins for documentation and development workflows.
 | [ocr](./plugins/ocr) | Extract text from images using OCR and copy to clipboard | 1.0.0 |
 | [gen-ai-image-prompt-creator](./plugins/gen-ai-image-prompt-creator) | Generate image prompts for illustrations, characters, manga, thumbnails, diagrams, and SNS | 1.0.0 |
 | [ai-news-fetcher](./plugins/ai-news-fetcher) | Fetch AI news and generate bilingual markdown articles | 1.0.0 |
-| [technyan-x-post-generator](./plugins/technyan-x-post-generator) | Generate X post drafts for Tech-nyan character | 1.0.0 |
 | [note-optimizer](./plugins/note-optimizer) | Optimize articles for note platform | 1.0.0 |
-| [x-post-optimizer](./plugins/x-post-optimizer) | Optimize X posts for algorithm and engagement | 1.0.0 |
 | [youtube-metadata-creator](./plugins/youtube-metadata-creator) | Generate YouTube video metadata for tech videos | 1.0.0 |
 | [tech-blog-writer](./plugins/tech-blog-writer) | Create and optimize tech blog articles with SEO | 1.0.0 |
 | [chrome-ext-toolkit](./plugins/chrome-ext-toolkit) | Chrome extension development and review response | 1.0.0 |
